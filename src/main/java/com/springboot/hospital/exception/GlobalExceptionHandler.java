@@ -1,4 +1,4 @@
-package com.springboot.hospital.controller;
+package com.springboot.hospital.exception;
 
 import java.util.HashMap;
 import org.springframework.http.HttpStatus;
@@ -7,10 +7,6 @@ import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 import com.springboot.hospital.dto.ErrorResponse;
-import com.springboot.hospital.exception.BusinessException;
-import com.springboot.hospital.exception.DoctorNotFoundException;
-import com.springboot.hospital.exception.PatientNotFoundException;
-import com.springboot.hospital.exception.ResourceNotFoundException;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler{
